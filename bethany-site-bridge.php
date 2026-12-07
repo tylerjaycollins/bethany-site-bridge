@@ -6,7 +6,7 @@
  *              recurrence (including "will not occur" dates), none of which core
  *              or plugin REST APIs expose — plus the site's custom PHP tweaks
  *              (formerly Code Snippets). Consumed by Atlas and by Claude Code.
- * Version:     0.17.1
+ * Version:     0.17.2
  * Author:      Tyler Collins
  * License:     GPL-2.0-or-later
  * Update URI:  https://github.com/tylerjaycollins/bethany-site-bridge
@@ -5238,6 +5238,9 @@ function bsb_sermon_push( WP_REST_Request $req ) {
 		}
 		$id = wp_update_post( wp_slash( $args ), true );
 	} else {
+		// Rock calls with a key, not a person, so name the author: left out, WordPress
+		// filled in an unrelated account (four Rock-made sermons showed "abbyp").
+		$args['post_author'] = bsb_posts_default_author();
 		$id = wp_insert_post( wp_slash( $args ), true );
 	}
 	if ( is_wp_error( $id ) ) {
