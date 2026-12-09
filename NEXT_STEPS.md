@@ -19,7 +19,7 @@ Living backlog for the Bethany Site Bridge plugin. Ships by tag push (CI builds 
 
 ## Polish items
 
-- **Fix the README's "source of truth" line.** It says to edit `atlas/wordpress/bethany-site-bridge.php` and sync here, but that copy stopped at 0.12.2; every release since 0.13 was made here (0.17.2 on 2026-12-07 too). Either drop the atlas copy and point the README here, or sync it back. Atlas is being retired, so dropping it is likely simpler.
+- ✅ 2026-12-09 (0.17.3): README now says this repo is the source of truth (Atlas retired). Same release removed the Atlas GF poke.
 - **Two "Tyler Collins" WordPress accounts.** User 2 `tylercollins` wrote every Atlas-era sermon; user 3 `tyleradmin` owns tyler@bethanycentral.org, so `bsb_default_author` (set to that email) puts new sermons and bulletins under 3. Both show the same name on the site. If it matters, point the option at `tylercollins`.
 
 ## Operational tooling

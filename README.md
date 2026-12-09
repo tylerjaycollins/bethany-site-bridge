@@ -132,8 +132,8 @@ Two things to know about TEC that the guards encode:
 
 ## Releasing
 
-Source of truth is the `atlas` repo at `wordpress/bethany-site-bridge.php`; this repo is
-the distribution channel. Edit there, sync here, then:
+This repo is the source of truth (Atlas is retired; its old `wordpress/` copy stopped at 0.12.2).
+Edit `bethany-site-bridge.php` here, then:
 
 1. Bump `Version:` in the plugin header
 2. Bump `version` in `manifest.json` and point `package` at the new tag
